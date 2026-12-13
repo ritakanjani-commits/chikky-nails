@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CHIKKY NAILS | Artificial Nails &amp; Custom Nail Art Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root {
+--bg-white: #ffffff;
+--bg-blush: #f8e2e2;
+--bg-blush-deep: #f4d6d6;
+--bg-card: #f6f6f6;
+--coral: #f29b88;
+--coral-soft: #f5a08c;
+--ink: #111111;
+--muted: #666666;
+--border: #eaeaea;
+--serif: 'Cormorant Garamond', Georgia, serif;
+--sans: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+--max-w: 1240px;
+--transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+html {
+scroll-behavior: smooth;
+font-size: 16px;
+}
+body {
+font-family: var(--sans);
+color: var(--ink);
+background: var(--bg-white);
+line-height: 1.6;
+-webkit-font-smoothing: antialiased;
+}
+img {
+display: block;
+max-width: 100%;
+}
+a {
+color: inherit;
+text-decoration: none;
+}
+button {
+font-family: inherit;
+cursor: pointer;
+}
+.container {
+width: 100%;
+max-width: var(--max-w);
+margin: 0 auto;
+padding: 0 24px;
+}
+/* Announcement Strip */
+.top-strip {
+background: var(--ink);
+color: #fff;
+text-align: center;
+font-size: 0.72rem;
+letter-spacing: 0.16em;
+text-transform: uppercase;
+padding: 8px 16px;
+}
+/* Sticky Header */
+.site-header {
+position: sticky;
+top: 0;
+z-index: 100;
+background: rgba(255, 255, 255, 0.96);
+backdrop-filter: blur(10px);
+border-bottom: 1px solid var(--border);
+}
+.header-inner {
+display: grid;
+grid-template-columns: 1fr auto 1fr;
+align-items: center;
+height: 74px;
+gap: 16px;
+}
+.nav-left {
+display: flex;
+align-items: center;
+gap: 28px;
+}
+.nav-link {
+font-size: 0.82rem;
+font-weight: 500;
+letter-spacing: 0.12em;
+text-transform: uppercase;
+color: var(--ink);
+position: relative;
+padding: 4px 0;
+transition: color var(--transition);
+}
+.nav-link::after {
+content: '';
+position: absolute;
+left: 0;
+bottom: 0;
+width: 0;
+height: 1.5px;
+background: var(--coral);
+transition: width var(--transition);
+}
+.nav-link:hover {
+color: var(--coral);
+}
+.nav-link:hover::after {
+width: 100%;
+}
+.brand-wordmark {
+font-family: var(--serif);
+font-size: 1.95rem;
+font-weight: 600;
+letter-spacing: 0.2em;
+text-transform: uppercase;
+color: var(--ink);
+text-align: center;
+white-space: nowrap;
+}
+.header-right {
+display: flex;
+align-items: center;
+justify-content: flex-end;
+gap: 18px;
+}
+.header-phone {
+font-size: 0.82rem;
+font-weight: 500;
+letter-spacing: 0.06em;
+color: var(--muted);
+transition: color var(--transition);
+}
+.header-phone:hover {
+color: var(--ink);
+}
+.btn-header {
+background: var(--ink);
+color: #fff;
+padding: 10px 20px;
+font-size: 0.75rem;
+font-weight: 500;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+border: 1px solid var(--ink);
+transition: all var(--transition);
+}
+.btn-header:hover {
+background: var(--coral);
+border-color: var(--coral);
+}
+.mobile-menu-btn {
+display: none;
+background: none;
+border: none;
+font-size: 1.4rem;
+color: var(--ink);
+padding: 4px;
+}
+.mobile-drawer {
+display: none;
+background: #fff;
+border-bottom: 1px solid var(--border);
+padding: 16px 24px 22px;
+flex-direction: column;
+gap: 14px;
+}
+.mobile-drawer.open {
+display: flex;
+}
+/* Hero Section */
+.hero {
+background: linear-gradient(135deg, var(--bg-blush) 0%, var(--bg-blush-deep) 100%);
+padding: 56px 0 112px;
+overflow: hidden;
+position: relative;
+}
+.hero-grid {
+display: grid;
+grid-template-columns: 1.05fr 0.95fr;
+align-items: center;
+gap: 48px;
+}
+.eyebrow {
+font-size: 0.75rem;
+font-weight: 500;
+letter-spacing: 0.22em;
+text-transform: uppercase;
+color: var(--ink);
+margin-bottom: 14px;
+display: inline-block;
+}
+.hero-title {
+font-family: var(--serif);
+font-size: clamp(2.6rem, 5vw, 4.3rem);
+font-weight: 500;
+line-height: 1.06;
+color: var(--ink);
+margin-bottom: 20px;
+}
+.hero-title em {
+font-style: italic;
+font-weight: 400;
+}
+.hero-copy {
+font-size: 1.02rem;
+color: #3f3838;
+max-width: 490px;
+margin-bottom: 32px;
+font-weight: 300;
+}
+.hero-actions {
+display: flex;
+flex-wrap: wrap;
+gap: 14px;
+}
+.btn-outline {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+padding: 14px 30px;
+font-size: 0.78rem;
+font-weight: 500;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+border: 1.5px solid var(--ink);
+color: var(--ink);
+background: transparent;
+transition: all var(--transition);
+}
+.btn-outline:hover {
+background: var(--ink);
+color: #fff;
+}
+.btn-solid {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+padding: 14px 32px;
+font-size: 0.78rem;
+font-weight: 500;
+letter-spacing: 0.15em;
+text-transform: uppercase;
+border: 1.5px solid var(--ink);
+background: var(--ink);
+color: #fff;
+transition: all var(--transition);
+}
+.btn-solid:hover {
+background: var(--coral);
+border-color: var(--coral);
+}
+.hero-media {
+position: relative;
+display: flex;
+justify-content: center;
+}
+.hero-img-frame {
+width: 100%;
+max-width: 500px;
+aspect-ratio: 4 / 4.6;
+overflow: hidden;
+border-radius: 240px 240px 0 0;
+box-shadow: 0 28px 60px rgba(17, 17, 17, 0.12);
+background: #f2d4d4;
+}
+.hero-img-frame img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 0.6s ease;
+}
+.hero-img-frame:hover img {
+transform: scale(1.03);
+}
+/* 3-Column Overlapping Category Cards */
+.categories-overlap {
+margin-top: -64px;
+position: relative;
+z-index: 10;
+padding-bottom: 72px;
+}
+.cat-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 28px;
+}
+.cat-card {
+position: relative;
+cursor: pointer;
+}
+.cat-img-wrap {
+aspect-ratio: 4 / 3.2;
+overflow: hidden;
+background: var(--bg-card);
+}
+.cat-img-wrap img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 0.55s ease;
+}
+.cat-card:hover .cat-img-wrap img {
+transform: scale(1.06);
+}
+.cat-floating-box {
+background: #fff;
+width: 84%;
+margin: -34px auto 0;
+padding: 18px 20px;
+text-align: center;
+position: relative;
+z-index: 2;
+box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+transition: transform var(--transition);
+}
+.cat-card:hover .cat-floating-box {
+transform: translateY(-4px);
+}
+.cat-floating-title {
+font-family: var(--serif);
+font-size: 1.45rem;
+font-weight: 600;
+color: var(--ink);
+margin-bottom: 4px;
+}
+.cat-floating-sub {
+font-size: 0.76rem;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+color: var(--coral);
+font-weight: 500;
+}
+/* Section Headers */
+.section {
+padding: 72px 0;
+}
+.section-head {
+text-align: center;
+margin-bottom: 44px;
+}
+.section-kicker {
+font-size: 0.75rem;
+font-weight: 500;
+letter-spacing: 0.22em;
+text-transform: uppercase;
+color: var(--coral);
+margin-bottom: 8px;
+display: block;
+}
+.section-title {
+font-family: var(--serif);
+font-size: clamp(2rem, 3.6vw, 2.8rem);
+font-weight: 500;
+color: var(--ink);
+line-height: 1.15;
+}
+.section-desc {
+color: var(--muted);
+font-size: 0.96rem;
+max-width: 540px;
+margin: 10px auto 0;
+font-weight: 300;
+}
+/* 4-Column Signature Sets / Deals Grid */
+.offers-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 24px;
+}
+.product-card {
+display: flex;
+flex-direction: column;
+}
+.product-thumb {
+position: relative;
+aspect-ratio: 1 / 1.08;
+background: var(--bg-card);
+overflow: hidden;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-bottom: 16px;
+}
+.product-thumb img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 0.5s ease;
+}
+.product-card:hover .product-thumb img {
+transform: scale(1.05);
+}
+.ribbon {
+position: absolute;
+top: 14px;
+left: -30px;
+width: 118px;
+text-align: center;
+background: var(--ink);
+color: #fff;
+font-size: 0.65rem;
+font-weight: 500;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+padding: 5px 0;
+transform: rotate(-45deg);
+z-index: 3;
+}
+.ribbon.coral {
+background: var(--coral);
+}
+.card-quick-btn {
+position: absolute;
+bottom: 14px;
+left: 14px;
+right: 14px;
+background: rgba(255, 255, 255, 0.96);
+color: var(--ink);
+border: 1px solid var(--border);
+padding: 10px;
+font-size: 0.72rem;
+font-weight: 500;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+text-align: center;
+opacity: 0;
+transform: translateY(8px);
+transition: all var(--transition);
+}
+.product-card:hover .card-quick-btn {
+opacity: 1;
+transform: translateY(0);
+}
+.card-quick-btn:hover {
+background: var(--ink);
+color: #fff;
+border-color: var(--ink);
+}
+.product-tag {
+font-size: 0.72rem;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+color: var(--coral);
+font-weight: 500;
+margin-bottom: 4px;
+}
+.product-title {
+font-family: var(--serif);
+font-size: 1.32rem;
+font-weight: 600;
+color: var(--ink);
+margin-bottom: 4px;
+}
+.product-meta {
+font-size: 0.88rem;
+color: var(--muted);
+font-weight: 300;
+}
+/* Editorial Story Split Section */
+.story-section {
+background: #fcf8f8;
+padding: 84px 0;
+border-top: 1px solid #f2e8e8;
+border-bottom: 1px solid #f2e8e8;
+}
+.story-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+align-items: center;
+gap: 64px;
+}
+.story-visual {
+position: relative;
+}
+.story-img-main {
+width: 86%;
+aspect-ratio: 4 / 4.4;
+object-fit: cover;
+box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+.story-img-accent {
+position: absolute;
+right: 0;
+bottom: -24px;
+width: 46%;
+aspect-ratio: 1 / 1;
+object-fit: cover;
+border: 8px solid #fff;
+box-shadow: 0 16px 36px rgba(0, 0, 0, 0.1);
+}
+.story-content h2 {
+font-family: var(--serif);
+font-size: clamp(2.1rem, 3.6vw, 3rem);
+font-weight: 500;
+line-height: 1.12;
+margin-bottom: 18px;
+}
+.story-content p {
+color: var(--muted);
+font-size: 0.98rem;
+margin-bottom: 18px;
+font-weight: 300;
+}
+.shape-pills {
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+margin: 22px 0 30px;
+}
+.shape-pill {
+padding: 7px 16px;
+background: #fff;
+border: 1px solid var(--border);
+font-size: 0.78rem;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+color: var(--ink);
+}
+/* Tabbed Services & Designs Section */
+.tabs-bar {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 10px;
+margin-bottom: 40px;
+}
+.tab-btn {
+padding: 10px 22px;
+font-size: 0.76rem;
+font-weight: 500;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+background: var(--bg-card);
+color: var(--ink);
+border: 1px solid transparent;
+transition: all var(--transition);
+}
+.tab-btn:hover {
+border-color: var(--coral);
+}
+.tab-btn.active {
+background: var(--coral-soft);
+color: #fff;
+}
+.catalog-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 24px;
+}
+.catalog-card {
+border: 1px solid var(--border);
+background: #fff;
+padding: 26px 22px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+transition: all var(--transition);
+}
+.catalog-card:hover {
+border-color: var(--coral);
+box-shadow: 0 14px 32px rgba(0, 0, 0, 0.05);
+transform: translateY(-3px);
+}
+.catalog-card.hidden {
+display: none;
+}
+.catalog-badge {
+font-size: 0.68rem;
+letter-spacing: 0.16em;
+text-transform: uppercase;
+color: var(--coral);
+font-weight: 600;
+margin-bottom: 10px;
+display: block;
+}
+.catalog-title {
+font-family: var(--serif);
+font-size: 1.48rem;
+font-weight: 600;
+color: var(--ink);
+margin-bottom: 10px;
+line-height: 1.2;
+}
+.catalog-desc {
+font-size: 0.9rem;
+color: var(--muted);
+font-weight: 300;
+margin-bottom: 20px;
+}
+.catalog-action {
+font-size: 0.74rem;
+font-weight: 500;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+color: var(--ink);
+border-bottom: 1px solid var(--ink);
+padding-bottom: 3px;
+align-self: flex-start;
+background: none;
+border-top: none;
+border-left: none;
+border-right: none;
+transition: color var(--transition), border-color var(--transition);
+}
+.catalog-action:hover {
+color: var(--coral);
+border-color: var(--coral);
+}
+/* Booking Section */
+.booking-section {
+background: var(--bg-blush);
+padding: 84px 0;
+}
+.booking-grid {
+display: grid;
+grid-template-columns: 0.95fr 1.05fr;
+gap: 52px;
+align-items: center;
+}
+.booking-info h2 {
+font-family: var(--serif);
+font-size: clamp(2.1rem, 3.8vw, 3rem);
+font-weight: 500;
+line-height: 1.12;
+margin-bottom: 16px;
+}
+.booking-info p {
+color: #3f3838;
+margin-bottom: 24px;
+font-weight: 300;
+}
+.booking-highlights {
+list-style: none;
+display: flex;
+flex-direction: column;
+gap: 12px;
+margin-bottom: 28px;
+font-size: 0.94rem;
+}
+.booking-highlights li {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+.booking-highlights span.dot {
+width: 6px;
+height: 6px;
+border-radius: 50%;
+background: var(--ink);
+display: inline-block;
+}
+.direct-links {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+}
+.booking-form-card {
+background: #fff;
+padding: 38px 36px;
+box-shadow: 0 22px 50px rgba(17, 17, 17, 0.08);
+}
+.form-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 18px;
+}
+.form-group {
+display: flex;
+flex-direction: column;
+gap: 6px;
+}
+.form-group.full {
+grid-column: 1 / -1;
+}
+.form-group label {
+font-size: 0.72rem;
+font-weight: 500;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+color: var(--ink);
+}
+.form-group input,
+.form-group select {
+width: 100%;
+padding: 12px 14px;
+border: 1px solid #dcdcdc;
+background: #fafafa;
+font-family: var(--sans);
+font-size: 0.92rem;
+color: var(--ink);
+outline: none;
+transition: border-color var(--transition), background var(--transition);
+}
+.form-group input:focus,
+.form-group select:focus {
+border-color: var(--ink);
+background: #fff;
+}
+.date-input-wrap {
+position: relative;
+display: flex;
+align-items: center;
+}
+.date-input-wrap input[type="text"] {
+padding-right: 42px;
+}
+.date-picker-btn {
+position: absolute;
+right: 8px;
+background: none;
+border: none;
+padding: 4px 6px;
+font-size: 1rem;
+color: var(--muted);
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.date-native-hidden {
+position: absolute;
+opacity: 0;
+width: 0;
+height: 0;
+pointer-events: none;
+}
+.form-submit {
+width: 100%;
+margin-top: 8px;
+}
+/* Footer */
+.site-footer {
+background: #fff;
+border-top: 1px solid var(--border);
+padding: 52px 0 34px;
+text-align: center;
+}
+.footer-wordmark {
+font-family: var(--serif);
+font-size: 2rem;
+font-weight: 600;
+letter-spacing: 0.22em;
+text-transform: uppercase;
+margin-bottom: 10px;
+}
+.footer-sub {
+font-size: 0.88rem;
+color: var(--muted);
+margin-bottom: 20px;
+font-weight: 300;
+}
+.footer-links {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 24px;
+margin-bottom: 26px;
+}
+.footer-links a {
+font-size: 0.76rem;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+color: var(--ink);
+}
+.footer-links a:hover {
+color: var(--coral);
+}
+.footer-bottom {
+font-size: 0.78rem;
+color: #888;
+border-top: 1px solid var(--border);
+padding-top: 20px;
+}
+/* Responsive */
+@media (max-width: 1024px) {
+.offers-grid,
+.catalog-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+.hero-grid,
+.story-grid,
+.booking-grid {
+grid-template-columns: 1fr;
+gap: 40px;
+}
+.hero {
+padding: 44px 0 96px;
+}
+.hero-content {
+text-align: center;
+}
+.hero-copy {
+margin-left: auto;
+margin-right: auto;
+}
+.hero-actions {
+justify-content: center;
+}
+}
+@media (max-width: 768px) {
+.nav-left,
+.header-phone,
+.btn-header {
+display: none;
+}
+.header-inner {
+grid-template-columns: auto 1fr auto;
+}
+.mobile-menu-btn {
+display: block;
+}
+.brand-wordmark {
+font-size: 1.5rem;
+letter-spacing: 0.16em;
+}
+.cat-grid {
+grid-template-columns: 1fr;
+gap: 28px;
+}
+.categories-overlap {
+margin-top: -40px;
+}
+.offers-grid,
+.catalog-grid,
+.form-grid {
+grid-template-columns: 1fr;
+}
+.booking-form-card {
+padding: 28px 22px;
+}
+.story-img-accent {
+display: none;
+}
+.story-img-main {
+width: 100%;
+}
+}
+</style>
+</head>
+<body>
+<div class="top-strip">
+Custom Artificial Nails &bull; Marriage, Party, Functions &amp; Kitty Party Fashion &bull; Call / WhatsApp: +91 79900 59905
+</div>
+<header class="site-header">
+<div class="container header-inner">
+<button class="mobile-menu-btn" id="menuToggle" aria-label="Open menu">&#9776;</button>
+<nav class="nav-left" aria-label="Main navigation">
+<a href="#home" class="nav-link">Home</a>
+<a href="#signature" class="nav-link">Designs</a>
+<a href="#services" class="nav-link">Services</a>
+<a href="#book" class="nav-link">Book</a>
+</nav>
+<a href="#home" class="brand-wordmark">CHIKKY NAILS</a>
+<div class="header-right">
+<a href="tel:+917990059905" class="header-phone">+91 79900 59905</a>
+<a href="#book" class="btn-header">Book Slot</a>
+</div>
+</div>
+<div class="mobile-drawer" id="mobileDrawer">
+<a href="#home" class="nav-link" onclick="closeMenu()">Home</a>
+<a href="#signature" class="nav-link" onclick="closeMenu()">Designs</a>
+<a href="#services" class="nav-link" onclick="closeMenu()">Services</a>
+<a href="#book" class="nav-link" onclick="closeMenu()">Book Appointment</a>
+<a href="tel:+917990059905" class="nav-link">Call +91 79900 59905</a>
+</div>
+</header>
+<main>
+<!-- Hero -->
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div class="hero-content">
+<span class="eyebrow">Nail Art &amp; Artificial Nail Studio</span>
+<h1 class="hero-title">Luxury Nails, <em>Crafted</em> for Every Occasion</h1>
+<p class="hero-copy">
+Custom artificial nails, gel extensions, and dreamy hand-painted art tailored for Marriage, Party, Functions &amp; Kitty Party Fashion. Small details make a big statement.
+</p>
+<div class="hero-actions">
+<a href="#signature" class="btn-outline">Explore Designs</a>
+<a href="#book" class="btn-solid">Book Appointment</a>
+</div>
+</div>
+<div class="hero-media">
+<div class="hero-img-frame">
+<img src="https://airtap.ai/files/blob_5nF9HyAW2nam3ucaerjKvLlnbFyT/chikky-hero-hands.jpg" alt="Chikky Nails Luxury Artificial Nail Art" />
+</div>
+</div>
+</div>
+</section>
+<!-- 3-Column Overlapping Category Cards -->
+<section class="categories-overlap">
+<div class="container">
+<div class="cat-grid">
+<div class="cat-card" onclick="selectAndBook('Marriage / Bridal', 'Bridal Extensions & Pearl Chrome')">
+<div class="cat-img-wrap">
+<img src="https://airtap.ai/files/blob_hYXsjlBCk00dtOrOl2ma9JAnY3Xf/chikky-cat-bridal.jpg" alt="Marriage and Bridal Nail Art" />
+</div>
+<div class="cat-floating-box">
+<h2 class="cat-floating-title">Bridal &amp; Marriage</h2>
+<span class="cat-floating-sub">Shimmer &bull; Pearl &bull; Custom Sets</span>
+</div>
+</div>
+<div class="cat-card" onclick="selectAndBook('Party / Function', 'Party Glam Swirls & Bows')">
+<div class="cat-img-wrap">
+<img src="https://airtap.ai/files/blob_VJyCfPZNvgdGqGQojYEy4M4F7qS4/chikky-cat-party.jpg" alt="Party and Function Glam Nails" />
+</div>
+<div class="cat-floating-box">
+<h2 class="cat-floating-title">Party &amp; Functions</h2>
+<span class="cat-floating-sub">Chrome &bull; 3D Swirls &bull; Glam</span>
+</div>
+</div>
+<div class="cat-card" onclick="selectAndBook('Kitty Party Fashion', 'Custom Floral & French Tips')">
+<div class="cat-img-wrap">
+<img src="https://airtap.ai/files/blob_HVXPuobgBUWGlcB9dFO21gMEUiMr/chikky-cat-custom.jpg" alt="Custom Nail Art & Kitty Party Fashion" />
+</div>
+<div class="cat-floating-box">
+<h2 class="cat-floating-title">Custom Nail Art</h2>
+<span class="cat-floating-sub">Floral &bull; Press-Ons &bull; Chic</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4-Column Signature Designs Grid -->
+<section class="section" id="signature">
+<div class="container">
+<div class="section-head">
+<span class="section-kicker">Signature Collection</span>
+<h2 class="section-title">Most Loved Nail Styles</h2>
+<p class="section-desc">Curated editorial finishes crafted on acrylic, gel extensions, or custom-fitted press-on sets.</p>
+</div>
+<div class="offers-grid">
+<article class="product-card">
+<div class="product-thumb">
+<span class="ribbon coral">Trending</span>
+<img src="https://airtap.ai/files/blob_HVXPuobgBUWGlcB9dFO21gMEUiMr/chikky-cat-custom.jpg" alt="French Bow Tips" />
+<button class="card-quick-btn" onclick="selectAndBook('Party / Function', 'French Bow Tips')">Book This Style</button>
+</div>
+<span class="product-tag">French &amp; Bows</span>
+<h3 class="product-title">French Bow Tips</h3>
+<p class="product-meta">Soft nude base with delicate white ribbons</p>
+</article>
+<article class="product-card">
+<div class="product-thumb">
+<span class="ribbon">Floral</span>
+<img src="https://airtap.ai/files/blob_5nF9HyAW2nam3ucaerjKvLlnbFyT/chikky-hero-hands.jpg" alt="Daisy Almond Art" />
+<button class="card-quick-btn" onclick="selectAndBook('Kitty Party Fashion', 'Daisy Almond Art')">Book This Style</button>
+</div>
+<span class="product-tag">Kitty Party</span>
+<h3 class="product-title">Daisy Almond Art</h3>
+<p class="product-meta">Dainty hand-painted flowers &amp; mirror gloss</p>
+</article>
+<article class="product-card">
+<div class="product-thumb">
+<span class="ribbon coral">Popular</span>
+<img src="https://airtap.ai/files/blob_VJyCfPZNvgdGqGQojYEy4M4F7qS4/chikky-cat-party.jpg" alt="Swirl and Hearts" />
+<button class="card-quick-btn" onclick="selectAndBook('Party / Function', 'Swirl & Hearts')">Book This Style</button>
+</div>
+<span class="product-tag">Party Glam</span>
+<h3 class="product-title">Swirl &amp; Hearts</h3>
+<p class="product-meta">Warm mocha swirls with mini heart accents</p>
+</article>
+<article class="product-card">
+<div class="product-thumb">
+<span class="ribbon">Bridal</span>
+<img src="https://airtap.ai/files/blob_hYXsjlBCk00dtOrOl2ma9JAnY3Xf/chikky-cat-bridal.jpg" alt="Chrome Sparkle" />
+<button class="card-quick-btn" onclick="selectAndBook('Marriage / Bridal', 'Chrome Sparkle')">Book This Style</button>
+</div>
+<span class="product-tag">Bridal Glow</span>
+<h3 class="product-title">Chrome Sparkle</h3>
+<p class="product-meta">Glazed blush finish with fine gold star lines</p>
+</article>
+</div>
+</div>
+</section>
+<!-- Editorial Story Split -->
+<section class="story-section">
+<div class="container story-grid">
+<div class="story-visual">
+<img class="story-img-main" src="https://airtap.ai/files/blob_hYXsjlBCk00dtOrOl2ma9JAnY3Xf/chikky-cat-bridal.jpg" alt="Chikky Nails Studio Craft" />
+<img class="story-img-accent" src="https://airtap.ai/files/blob_VJyCfPZNvgdGqGQojYEy4M4F7qS4/chikky-cat-party.jpg" alt="Custom Nail Shapes" />
+</div>
+<div class="story-content">
+<span class="eyebrow">Chikky Nails Studio</span>
+<h2>Small Details, Big Statement</h2>
+<p>
+Whether it is your wedding week, a family function, or a kitty party afternoon, your nails deserve a finish that feels effortless and unforgettable.
+</p>
+<p>
+Every set is shaped and balanced to suit your hands, with acrylic extensions, soft gel overlays, and reusable custom press-ons.
+</p>
+<div class="shape-pills">
+<span class="shape-pill">Almond</span>
+<span class="shape-pill">Coffin</span>
+<span class="shape-pill">Stiletto</span>
+<span class="shape-pill">Square</span>
+</div>
+<a href="#book" class="btn-solid">Book Your Slot</a>
+</div>
+</div>
+</section>
+<!-- Tabbed Services & Designs Grid -->
+<section class="section" id="services">
+<div class="container">
+<div class="section-head">
+<span class="section-kicker">Our Services</span>
+<h2 class="section-title">Tailored to Your Vibe</h2>
+<p class="section-desc">Filter by occasion or finish and tap any style to pre-fill your WhatsApp booking.</p>
+</div>
+<div class="tabs-bar" role="tablist">
+<button class="tab-btn active" data-filter="all">All Styles</button>
+<button class="tab-btn" data-filter="extensions">Nail Extensions</button>
+<button class="tab-btn" data-filter="bridal">Bridal &amp; Party</button>
+<button class="tab-btn" data-filter="art">Gel &amp; Nail Art</button>
+</div>
+<div class="catalog-grid" id="catalogGrid">
+<div class="catalog-card" data-category="bridal">
+<div>
+<span class="catalog-badge">Bridal Special</span>
+<h3 class="catalog-title">Marriage &amp; Bridal</h3>
+<p class="catalog-desc">Elegant bridal extensions, shimmer chrome, pearl accents, and custom matching sets for your big day.</p>
+</div>
+<button class="catalog-action" onclick="selectAndBook('Marriage / Bridal', 'Marriage & Bridal Custom Set')">Book Bridal Set</button>
+</div>
+<div class="catalog-card" data-category="bridal">
+<div>
+<span class="catalog-badge">Occasion Glam</span>
+<h3 class="catalog-title">Party &amp; Functions</h3>
+<p class="catalog-desc">Statement glam nails with bows, French tips, 3D swirls, and festive sparkle for every celebration.</p>
+</div>
+<button class="catalog-action" onclick="selectAndBook('Party / Function', 'Party & Functions Glam')">Book Party Glam</button>
+</div>
+<div class="catalog-card" data-category="art">
+<div>
+<span class="catalog-badge">Trendy &amp; Chic</span>
+<h3 class="catalog-title">Kitty Party Fashion</h3>
+<p class="catalog-desc">Playful, chic sets featuring daisy florals, pastel ombre, and cute heart motifs that stand out.</p>
+</div>
+<button class="catalog-action" onclick="selectAndBook('Kitty Party Fashion', 'Kitty Party Fashion Set')">Book Kitty Party Set</button>
+</div>
+<div class="catalog-card" data-category="extensions">
+<div>
+<span class="catalog-badge">Custom Fit</span>
+<h3 class="catalog-title">Artificial Nails</h3>
+<p class="catalog-desc">Acrylic, gel extensions, and custom press-ons shaped cleanly to almond, coffin, stiletto, or square.</p>
+</div>
+<button class="catalog-action" onclick="selectAndBook('Artificial Nails / Regular', 'Artificial Nail Extensions')">Book Extensions</button>
+</div>
+<div class="catalog-card" data-category="art">
+<div>
+<span class="catalog-badge">Classic French</span>
+<h3 class="catalog-title">Bow French Tips</h3>
+<p class="catalog-desc">Timeless nude pink base paired with crisp white French tips and delicate hand-drawn bows.</p>
+</div>
+<button class="catalog-action" onclick="selectAndBook('Party / Function', 'Bow French Tips')">Select Design</button>
+</div>
+<div class="catalog-card" data-category="art">
+<div>
+<span class="catalog-badge">Soft Everyday</span>
+<h3 class="catalog-title">Floral Nude</h3>
+<p class="catalog-desc">Delicate white daisies on sheer blush nude for a clean, soft, everyday-luxe look.</p>
+</div>
+<button class="catalog-action" onclick="selectAndBook('Kitty Party Fashion', 'Floral Nude')">Select Design</button>
+</div>
+<div class="catalog-card" data-category="extensions">
+<div>
+<span class="catalog-badge">Mirror Shine</span>
+<h3 class="catalog-title">Rose Gold Chrome</h3>
+<p class="catalog-desc">High-gloss rose gold mirror glaze with fine star and shimmer line detailing.</p>
+</div>
+<button class="catalog-action" onclick="selectAndBook('Marriage / Bridal', 'Rose Gold Chrome')">Select Design</button>
+</div>
+<div class="catalog-card" data-category="art">
+<div>
+<span class="catalog-badge">Mocha Aesthetic</span>
+<h3 class="catalog-title">Heart Swirl Art</h3>
+<p class="catalog-desc">Creamy latte and mocha swirls finished with tiny minimalist heart details.</p>
+</div>
+<button class="catalog-action" onclick="selectAndBook('Kitty Party Fashion', 'Heart Swirl Art')">Select Design</button>
+</div>
+</div>
+</div>
+</section>
+<!-- WhatsApp Booking Section -->
+<section class="booking-section" id="book">
+<div class="container booking-grid">
+<div class="booking-info">
+<span class="eyebrow">Ready for Pretty Nails?</span>
+<h2>Book Your Appointment</h2>
+<p>
+Pick your occasion and favourite nail style, then send your slot request directly on WhatsApp or call us.
+</p>
+<ul class="booking-highlights">
+<li><span class="dot"></span> Artificial Nails, Gel &amp; Acrylic Extensions</li>
+<li><span class="dot"></span> Marriage, Party, Function &amp; Kitty Party Fashion</li>
+<li><span class="dot"></span> Custom Press-Ons in Your Exact Nail Size</li>
+</ul>
+<div class="direct-links">
+<a href="tel:+917990059905" class="btn-outline">Call +91 79900 59905</a>
+<a href="https://wa.me/917990059905?text=Hi%20Chikky%20Nails%2C%20I%20would%20like%20to%20book%20a%20nail%20appointment." target="_blank" rel="noopener" class="btn-solid">WhatsApp Directly</a>
+</div>
+</div>
+<div class="booking-form-card">
+<form id="bookingForm" class="form-grid">
+<div class="form-group">
+<label for="custName">Your Name</label>
+<input type="text" id="custName" name="custName" placeholder="e.g. Priya Patel" required />
+</div>
+<div class="form-group">
+<label for="custPhone">Phone Number</label>
+<input type="tel" id="custPhone" name="custPhone" placeholder="e.g. 98765 43210" required />
+</div>
+<div class="form-group">
+<label for="occasion">Occasion</label>
+<select id="occasion" name="occasion">
+<option value="Marriage / Bridal">Marriage / Bridal</option>
+<option value="Party / Function">Party / Function</option>
+<option value="Kitty Party Fashion">Kitty Party Fashion</option>
+<option value="Artificial Nails / Regular">Artificial Nails / Regular</option>
+</select>
+</div>
+<div class="form-group">
+<label for="prefDate">Preferred Date (dd-mm-yyyy)</label>
+<div class="date-input-wrap">
+<input type="text" id="prefDate" name="prefDate" placeholder="dd-mm-yyyy" maxlength="10" inputmode="numeric" pattern="\d{2}-\d{2}-\d{4}" />
+<button type="button" class="date-picker-btn" id="datePickerTrigger" aria-label="Choose date">&#128197;</button>
+<input type="date" id="nativeDate" class="date-native-hidden" tabindex="-1" />
+</div>
+</div>
+<div class="form-group">
+<label for="personsCount">Persons</label>
+<input type="number" id="personsCount" name="personsCount" min="1" max="50" value="1" required />
+</div>
+<div class="form-group">
+<label for="childCount">Child</label>
+<input type="number" id="childCount" name="childCount" min="0" max="50" value="0" />
+</div>
+<div class="form-group full">
+<label for="stylePref">Design / Style Preference</label>
+<input type="text" id="stylePref" name="stylePref" placeholder="e.g. French Bow Tips, Almond Chrome, Daisy Art" />
+</div>
+<div class="form-group full">
+<button type="submit" class="btn-solid form-submit">Book Appointment on WhatsApp</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-wordmark">CHIKKY NAILS</div>
+<p class="footer-sub">Artificial Nails &bull; Marriage &bull; Party &bull; Function &bull; Kitty Party Fashion</p>
+<div class="footer-links">
+<a href="#home">Home</a>
+<a href="#signature">Designs</a>
+<a href="#services">Services</a>
+<a href="#book">Book</a>
+<a href="tel:+917990059905">+91 79900 59905</a>
+</div>
+<div class="footer-bottom">
+&copy; 2026 Chikky Nails. All rights reserved.
+</div>
+</div>
+</footer>
+<script>
+// Mobile menu toggle
+const menuToggle = document.getElementById('menuToggle');
+const mobileDrawer = document.getElementById('mobileDrawer');
+menuToggle.addEventListener('click', () => {
+mobileDrawer.classList.toggle('open');
+});
+function closeMenu() {
+mobileDrawer.classList.remove('open');
+}
+// Category tabs filter
+const tabBtns = document.querySelectorAll('.tab-btn');
+const catalogCards = document.querySelectorAll('.catalog-card');
+tabBtns.forEach((btn) => {
+btn.addEventListener('click', () => {
+tabBtns.forEach((b) => b.classList.remove('active'));
+btn.classList.add('active');
+const filter = btn.dataset.filter;
+catalogCards.forEach((card) => {
+if (filter === 'all' || card.dataset.category === filter) {
+card.classList.remove('hidden');
+} else {
+card.classList.add('hidden');
+}
+});
+});
+});
+// Pre-fill booking form from design cards
+function selectAndBook(occasionVal, styleVal) {
+const occSelect = document.getElementById('occasion');
+const styleInput = document.getElementById('stylePref');
+if (occSelect) occSelect.value = occasionVal;
+if (styleInput) styleInput.value = styleVal;
+document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+}
+// Preferred Date dd-mm-yyyy formatting & calendar sync
+const prefDateInput = document.getElementById('prefDate');
+const nativeDateInput = document.getElementById('nativeDate');
+const datePickerTrigger = document.getElementById('datePickerTrigger');
+prefDateInput.addEventListener('input', (e) => {
+let digits = e.target.value.replace(/\D/g, '').slice(0, 8);
+let formatted = '';
+if (digits.length > 0) formatted += digits.slice(0, 2);
+if (digits.length >= 3) formatted += '-' + digits.slice(2, 4);
+if (digits.length >= 5) formatted += '-' + digits.slice(4, 8);
+e.target.value = formatted;
+});
+datePickerTrigger.addEventListener('click', () => {
+if (nativeDateInput.showPicker) {
+nativeDateInput.showPicker();
+} else {
+nativeDateInput.click();
+}
+});
+nativeDateInput.addEventListener('change', () => {
+if (nativeDateInput.value) {
+const [yyyy, mm, dd] = nativeDateInput.value.split('-');
+prefDateInput.value = `${dd}-${mm}-${yyyy}`;
+}
+});
+// WhatsApp Booking Form Submit
+document.getElementById('bookingForm').addEventListener('submit', function (e) {
+e.preventDefault();
+const name = document.getElementById('custName').value.trim();
+const phone = document.getElementById('custPhone').value.trim();
+const occasion = document.getElementById('occasion').value;
+const date = document.getElementById('prefDate').value;
+const persons = document.getElementById('personsCount').value || '1';
+const child = document.getElementById('childCount').value || '0';
+const style = document.getElementById('stylePref').value.trim();
+let msg = `💅 *New Appointment Request — Chikky Nails*\n\n`;
+msg += `👤 *Name:* ${name}\n`;
+msg += `📞 *Phone:* ${phone}\n`;
+msg += `✨ *Occasion:* ${occasion}\n`;
+if (date) msg += `📅 *Preferred Date:* ${date}\n`;
+msg += `👥 *Persons:* ${persons}\n`;
+msg += `🧒 *Child:* ${child}\n`;
+if (style) msg += `🎨 *Style Preference:* ${style}\n`;
+msg += `\nPlease confirm my slot! 💖`;
+const url = `https://wa.me/917990059905?text=${encodeURIComponent(msg)}`;
+window.open(url, '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
