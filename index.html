@@ -4,6 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>CHIKKY NAILS | Artificial Nails &amp; Custom Nail Art Studio</title>
+<link rel="icon" type="image/jpeg" href="https://airtap.ai/files/blob_jBey8IzBLMBrGjt8bHyNiCzOSauO/message-3AC441DA6B57DC21D964.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -841,6 +842,165 @@ display: none;
 width: 100%;
 }
 }
+
+/* Brand Logo Lockup */
+.brand-wordmark {
+display: inline-flex;
+align-items: center;
+gap: 10px;
+}
+.brand-logo-img {
+width: 42px;
+height: 42px;
+border-radius: 50%;
+object-fit: cover;
+border: 1.5px solid #f2d4d4;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+flex-shrink: 0;
+}
+.footer-logo-img {
+width: 72px;
+height: 72px;
+border-radius: 50%;
+object-fit: cover;
+border: 2px solid #f2d4d4;
+margin: 0 auto 14px;
+box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+/* Real Studio Gallery & Reels */
+.studio-gallery-section {
+background: #fffafb;
+border-top: 1px solid #f2e8e8;
+border-bottom: 1px solid #f2e8e8;
+}
+.studio-photos-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 24px;
+margin-bottom: 44px;
+}
+.studio-photo-card {
+background: #fff;
+border: 1px solid var(--border);
+overflow: hidden;
+display: flex;
+flex-direction: column;
+}
+.studio-photo-wrap {
+aspect-ratio: 4 / 3;
+overflow: hidden;
+background: var(--bg-card);
+}
+.studio-photo-wrap img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 0.5s ease;
+}
+.studio-photo-card:hover .studio-photo-wrap img {
+transform: scale(1.04);
+}
+.studio-photo-info {
+padding: 18px 20px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 12px;
+flex-wrap: wrap;
+}
+.studio-photo-title {
+font-family: var(--serif);
+font-size: 1.25rem;
+font-weight: 600;
+color: var(--ink);
+}
+.studio-photo-sub {
+font-size: 0.85rem;
+color: var(--muted);
+font-weight: 300;
+}
+.reels-subhead {
+text-align: center;
+margin-bottom: 26px;
+}
+.reels-subhead h3 {
+font-family: var(--serif);
+font-size: 1.8rem;
+font-weight: 500;
+color: var(--ink);
+margin-bottom: 4px;
+}
+.reels-subhead p {
+font-size: 0.9rem;
+color: var(--muted);
+font-weight: 300;
+}
+.reels-grid {
+display: grid;
+grid-template-columns: repeat(5, 1fr);
+gap: 18px;
+}
+.reel-card {
+background: #fff;
+border: 1px solid var(--border);
+overflow: hidden;
+display: flex;
+flex-direction: column;
+}
+.reel-video-wrap {
+position: relative;
+aspect-ratio: 9 / 16;
+background: #141414;
+overflow: hidden;
+}
+.reel-video-wrap video {
+width: 100%;
+height: 100%;
+object-fit: cover;
+display: block;
+}
+.reel-card-foot {
+padding: 10px 12px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 8px;
+}
+.reel-label {
+font-size: 0.72rem;
+letter-spacing: 0.12em;
+text-transform: uppercase;
+color: var(--muted);
+font-weight: 500;
+}
+.reel-book-link {
+font-size: 0.72rem;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+color: var(--coral);
+font-weight: 600;
+background: none;
+border: none;
+padding: 0;
+}
+@media (max-width: 1024px) {
+.reels-grid {
+grid-template-columns: repeat(3, 1fr);
+}
+}
+@media (max-width: 640px) {
+.brand-logo-img {
+width: 34px;
+height: 34px;
+}
+.studio-photos-grid {
+grid-template-columns: 1fr;
+}
+.reels-grid {
+grid-template-columns: repeat(2, 1fr);
+gap: 12px;
+}
+}
 </style>
 </head>
 <body>
@@ -853,10 +1013,11 @@ Custom Artificial Nails &bull; Marriage, Party, Functions &amp; Kitty Party Fash
 <nav class="nav-left" aria-label="Main navigation">
 <a href="#home" class="nav-link">Home</a>
 <a href="#signature" class="nav-link">Designs</a>
+<a href="#gallery" class="nav-link">Gallery</a>
 <a href="#services" class="nav-link">Services</a>
 <a href="#book" class="nav-link">Book</a>
 </nav>
-<a href="#home" class="brand-wordmark">CHIKKY NAILS</a>
+<a href="#home" class="brand-wordmark"><img class="brand-logo-img" src="https://airtap.ai/files/blob_jBey8IzBLMBrGjt8bHyNiCzOSauO/message-3AC441DA6B57DC21D964.jpg" alt="Chikky Nails Logo" /><span>CHIKKY NAILS</span></a>
 <div class="header-right">
 <a href="tel:+917990059905" class="header-phone">+91 79900 59905</a>
 <a href="#book" class="btn-header">Book Slot</a>
@@ -865,6 +1026,7 @@ Custom Artificial Nails &bull; Marriage, Party, Functions &amp; Kitty Party Fash
 <div class="mobile-drawer" id="mobileDrawer">
 <a href="#home" class="nav-link" onclick="closeMenu()">Home</a>
 <a href="#signature" class="nav-link" onclick="closeMenu()">Designs</a>
+<a href="#gallery" class="nav-link" onclick="closeMenu()">Gallery</a>
 <a href="#services" class="nav-link" onclick="closeMenu()">Services</a>
 <a href="#book" class="nav-link" onclick="closeMenu()">Book Appointment</a>
 <a href="tel:+917990059905" class="nav-link">Call +91 79900 59905</a>
@@ -974,6 +1136,158 @@ Custom artificial nails, gel extensions, and dreamy hand-painted art tailored fo
 <span class="product-tag">Bridal Glow</span>
 <h3 class="product-title">Chrome Sparkle</h3>
 <p class="product-meta">Glazed blush finish with fine gold star lines</p>
+</article>
+</div>
+</div>
+</section>
+<!-- Real Studio Work & Reels -->
+<section class="section studio-gallery-section" id="gallery">
+<div class="container">
+<div class="section-head">
+<span class="section-kicker">Real Studio Work</span>
+<h2 class="section-title">Fresh From Our Nail Table</h2>
+<p class="section-desc">Real client sets, custom bows, and studio reels crafted at Chikky Nails.</p>
+</div>
+<div class="studio-photos-grid">
+<article class="studio-photo-card">
+<div class="studio-photo-wrap">
+<img src="https://airtap.ai/files/blob_9O5a5x1EtITR4YTwmza4aMKOydFR/message-3A3A5D04E42575295726.jpg" alt="Pearl French Almond Nails with 3D Crystal Bow" loading="lazy" />
+</div>
+<div class="studio-photo-info">
+<div>
+<h3 class="studio-photo-title">Pearl French Bow Set</h3>
+<p class="studio-photo-sub">Sheer blush base with soft French tips &amp; 3D crystal bow charms</p>
+</div>
+<button class="catalog-action" onclick="selectAndBook('Marriage / Bridal', 'Pearl French Bow Set')">Book This Look</button>
+</div>
+</article>
+<article class="studio-photo-card">
+<div class="studio-photo-wrap">
+<img src="https://airtap.ai/files/blob_vMc7T7lwEqwgRBRAD8jXkMocstYl/message-3A8705B14993DC306E55.jpg" alt="Pink Polka Dot and Striped Almond Nails with Gold Accent" loading="lazy" />
+</div>
+<div class="studio-photo-info">
+<div>
+<h3 class="studio-photo-title">Blush Polka &amp; Gold Line</h3>
+<p class="studio-photo-sub">Playful pastel pink stripes, dots &amp; metallic gold detail</p>
+</div>
+<button class="catalog-action" onclick="selectAndBook('Kitty Party Fashion', 'Blush Polka & Gold Line')">Book This Look</button>
+</div>
+</article>
+</div>
+<div class="reels-subhead">
+<h3>Studio Reels</h3>
+<p>Tap any video to watch our nail extensions, finishes, and real client transformations.</p>
+</div>
+<div class="reels-grid">
+<article class="reel-card">
+<div class="reel-video-wrap">
+<video controls playsinline preload="metadata" muted loop>
+<source src="https://airtap.ai/files/blob_X3Kch9dxuotp19gToCh6yUgBoBdD/message-3AD07CF3B389BF234D1A.mp4" type="video/mp4" />
+</video>
+</div>
+<div class="reel-card-foot">
+<span class="reel-label">Reel 01</span>
+<button class="reel-book-link" onclick="selectAndBook('Party / Function', 'Studio Reel 01 Design')">Book</button>
+</div>
+</article>
+<article class="reel-card">
+<div class="reel-video-wrap">
+<video controls playsinline preload="metadata" muted loop>
+<source src="https://airtap.ai/files/blob_4YHNsKTiiU0ppF528RFIkyHL4pUV/message-3A4FBAD7A9E29DEAA618.mp4" type="video/mp4" />
+</video>
+</div>
+<div class="reel-card-foot">
+<span class="reel-label">Reel 02</span>
+<button class="reel-book-link" onclick="selectAndBook('Party / Function', 'Studio Reel 02 Design')">Book</button>
+</div>
+</article>
+<article class="reel-card">
+<div class="reel-video-wrap">
+<video controls playsinline preload="metadata" muted loop>
+<source src="https://airtap.ai/files/blob_OB00wWUsORXV4TQCnKEHVchLD5xA/message-3A3D86ECC07F58608EBC.mp4" type="video/mp4" />
+</video>
+</div>
+<div class="reel-card-foot">
+<span class="reel-label">Reel 03</span>
+<button class="reel-book-link" onclick="selectAndBook('Party / Function', 'Studio Reel 03 Design')">Book</button>
+</div>
+</article>
+<article class="reel-card">
+<div class="reel-video-wrap">
+<video controls playsinline preload="metadata" muted loop>
+<source src="https://airtap.ai/files/blob_UBDcNu29g6FHTOo2CYiOyQjELgx1/message-3ABECCC56569D1D41E70.mp4" type="video/mp4" />
+</video>
+</div>
+<div class="reel-card-foot">
+<span class="reel-label">Reel 04</span>
+<button class="reel-book-link" onclick="selectAndBook('Party / Function', 'Studio Reel 04 Design')">Book</button>
+</div>
+</article>
+<article class="reel-card">
+<div class="reel-video-wrap">
+<video controls playsinline preload="metadata" muted loop>
+<source src="https://airtap.ai/files/blob_mmTFNjwm2Na5KJgNIpGPBBvqofLa/message-3A94BEDA024CE501139D.mp4" type="video/mp4" />
+</video>
+</div>
+<div class="reel-card-foot">
+<span class="reel-label">Reel 05</span>
+<button class="reel-book-link" onclick="selectAndBook('Party / Function', 'Studio Reel 05 Design')">Book</button>
+</div>
+</article>
+<article class="reel-card">
+<div class="reel-video-wrap">
+<video controls playsinline preload="metadata" muted loop>
+<source src="https://airtap.ai/files/blob_uSAZ7tMiWXeBaT0tgST9C4f42byB/message-3AAA11022404C1D5C737.mp4" type="video/mp4" />
+</video>
+</div>
+<div class="reel-card-foot">
+<span class="reel-label">Reel 06</span>
+<button class="reel-book-link" onclick="selectAndBook('Party / Function', 'Studio Reel 06 Design')">Book</button>
+</div>
+</article>
+<article class="reel-card">
+<div class="reel-video-wrap">
+<video controls playsinline preload="metadata" muted loop>
+<source src="https://airtap.ai/files/blob_8u04YmyleOaXPoD6cdOnqMkgAaBW/message-3A6568B38BB6E76B0CF6.mp4" type="video/mp4" />
+</video>
+</div>
+<div class="reel-card-foot">
+<span class="reel-label">Reel 07</span>
+<button class="reel-book-link" onclick="selectAndBook('Party / Function', 'Studio Reel 07 Design')">Book</button>
+</div>
+</article>
+<article class="reel-card">
+<div class="reel-video-wrap">
+<video controls playsinline preload="metadata" muted loop>
+<source src="https://airtap.ai/files/blob_I3tC0d0sajR2YxkawgiecXj3WdWm/message-3A037E86D491EF641D94.mp4" type="video/mp4" />
+</video>
+</div>
+<div class="reel-card-foot">
+<span class="reel-label">Reel 08</span>
+<button class="reel-book-link" onclick="selectAndBook('Party / Function', 'Studio Reel 08 Design')">Book</button>
+</div>
+</article>
+<article class="reel-card">
+<div class="reel-video-wrap">
+<video controls playsinline preload="metadata" muted loop>
+<source src="https://airtap.ai/files/blob_7nj1zpINLabiqs71l4rEueZS07wb/message-3A4F6B07749A3E2CB26E.mp4" type="video/mp4" />
+</video>
+</div>
+<div class="reel-card-foot">
+<span class="reel-label">Reel 09</span>
+<button class="reel-book-link" onclick="selectAndBook('Party / Function', 'Studio Reel 09 Design')">Book</button>
+</div>
+</article>
+<article class="reel-card">
+<div class="reel-video-wrap">
+<video controls playsinline preload="metadata" muted loop>
+<source src="https://airtap.ai/files/blob_kOvnmgsSoyKFELKvvq2eHw0NGJsm/message-3A5844E4D2E258FBC7F9.mp4" type="video/mp4" />
+</video>
+</div>
+<div class="reel-card-foot">
+<span class="reel-label">Reel 10</span>
+<button class="reel-book-link" onclick="selectAndBook('Party / Function', 'Studio Reel 10 Design')">Book</button>
+</div>
 </article>
 </div>
 </div>
@@ -1154,6 +1468,7 @@ Pick your occasion and favourite nail style, then send your slot request directl
 </main>
 <footer class="site-footer">
 <div class="container">
+<img class="footer-logo-img" src="https://airtap.ai/files/blob_jBey8IzBLMBrGjt8bHyNiCzOSauO/message-3AC441DA6B57DC21D964.jpg" alt="Chikky Nails Logo" />
 <div class="footer-wordmark">CHIKKY NAILS</div>
 <p class="footer-sub">Artificial Nails &bull; Marriage &bull; Party &bull; Function &bull; Kitty Party Fashion</p>
 <div class="footer-links">
